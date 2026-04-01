@@ -2,12 +2,66 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISIONFRAME AI Video Generator</title>
     <link rel="stylesheet" href="styles.css">
-    <title>VISIONFRAME</title>
 </head>
 <body>
-    <h1>Welcome to VISIONFRAME</h1>
+    <header>
+        <h1>VISIONFRAME AI Video Generator</h1>
+        <nav>
+            <ul>
+                <li><a href="#settings">Settings</a></li>
+                <li><a href="#video-grid">Video Grid</a></li>
+                <li><a href="#progress">Progress Tracker</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Create Stunning Videos with AI</h2>
+        <p>Your personalized video generation tool.</p>
+        <button id="generate-video">Generate Video</button>
+    </section>
+    <section id="settings" class="settings">
+        <h3>Settings</h3>
+        <div class="grid">
+            <div class="setting-option">
+                <label for="resolution">Resolution:</label>
+                <select id="resolution">
+                    <option value="720p">720p</option>
+                    <option value="1080p">1080p</option>
+                    <option value="4k">4K</option>
+                </select>
+            </div>
+            <div class="setting-option">
+                <label for="duration">Duration:</label>
+                <input type="number" id="duration" min="1" max="60" value="5"> minutes
+            </div>
+            <div class="setting-option">
+                <label for="template">Template:</label>
+                <select id="template">
+                    <option value="basic">Basic</option>
+                    <option value="professional">Professional</option>
+                    <option value="creative">Creative</option>
+                </select>
+            </div>
+        </div>
+    </section>
+    <section id="progress" class="progress-tracker">
+        <h3>Progress Tracker</h3>
+        <div id="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+        <p id="progress-status">Status: Not started</p>
+    </section>
+    <section id="video-grid" class="video-grid">
+        <h3>Your Videos</h3>
+        <div class="grid">
+            <!-- Thumbnails of generated videos will appear here -->
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 VISIONFRAME AI Video Generator. All rights reserved.</p>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
