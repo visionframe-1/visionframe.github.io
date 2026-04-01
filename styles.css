@@ -1,6 +1,50 @@
+/* Complete VISIONFRAME Styling with Modern Dark Theme, Gradient Backgrounds, Cyan Accent Colors, and Responsive Grid Layouts */
+
 body {
+    background: linear-gradient(to right, #1a1a1a, #333);
+    color: #fff;
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #333;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #00d4ff;
+}
+
+.header {
+    background: rgba(0, 0, 0, 0.8);
     padding: 20px;
+    text-align: center;
+}
+
+.button {
+    background-color: #00d4ff;
+    border: none;
+    color: black;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #00b3cc;
+}
+
+.footer {
+    background: rgba(0, 0, 0, 0.8);
+    text-align: center;
+    padding: 10px;
+    position: relative;
+}
+
+@media (max-width: 600px) {
+    body {
+        grid-template-columns: 1fr;
+    }
 }
